@@ -6,7 +6,7 @@ This is a simple C++ calculator project.
 
 - Add two numbers.
 - subtract two numbers
-
+- Multiply two numbers
 
 
   
