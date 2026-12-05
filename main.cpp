@@ -34,13 +34,19 @@ int main()
     std::cout << "2 - 3 = " << subtract(2, 3) << std::endl;  
     std::cout << "2 * 3 = " << multiply(2, 3) << std::endl;
 	std::cout << "3 / 2 = " << divide(3,2) << std::endl;
-    return 0;
-    //test 2
+   
+    //second test
     std::cout << "Calculator App" << std::endl;
     std::cout << "2 + 5 = " << add(2, 5) << std::endl;
     std::cout << "2 - 5 = " << subtract(2, 5) << std::endl;
     std::cout << "2 * 5 = " << multiply(2, 5) << std::endl;
     std::cout << "3 / 5 = " << divide(3, 5) << std::endl;
+   
+    
+    
+    
+    
+    
     return 0;
 
 
