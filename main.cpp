@@ -31,8 +31,8 @@ int main()
 {
     std::cout << "Calculator App" << std::endl;
     std::cout << "2 + 3 = " << add(2, 3) << std::endl;
-    std::cout << "2 - 3 = " << subtract(5, 2) << std::endl;  
-    std::cout << "2 * 3 = " << subtract(3, 2) << std::endl;
+    std::cout << "2 - 3 = " << subtract(2, 3) << std::endl;  
+    std::cout << "2 * 3 = " << multiply(2, 3) << std::endl;
 	std::cout << "3 / 2 = " << divide(3,2) << std::endl;
     return 0;
 }
